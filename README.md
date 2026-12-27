@@ -19,10 +19,15 @@
   </tr>
 </table>
 
-实机录屏（点击链接查看或下载；已去除音轨与状态栏）：
+### 实机录屏
 
-- [交互实验：信念天平手动抽卡与参数调节](docs/media/demo-interactive-lab.mp4)
-- [探索足迹账本：归档清理与往期回看](docs/media/demo-ledger-and-archive.mp4)
+**交互实验：信念天平手动抽卡与参数调节**
+
+https://github.com/user-attachments/assets/2e0b1664-0dd0-4be7-a1f4-e7c8e552c3ff
+
+**探索足迹账本：归档清理与往期回看**
+
+https://github.com/user-attachments/assets/8511ece3-d78d-4813-a25c-dce6038752b0
 
 ## 功能一览
 
