@@ -1,0 +1,8 @@
+{
+  "description": "一个适配手机端的个人认知边界探索空间，每3天发布一篇基于最近发展区选材的深度文章，带交互可视化、原理检验和学习足迹账本。",
+  "entry": "client/dist/index.html",
+  "name": "认知边界探索空间",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ren-zhi-bian-jie-tan-suo-kong-jian-zpd-space"
+}

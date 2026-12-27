@@ -1,0 +1,7 @@
+{
+  "cadence_days": 3,
+  "publish_time": "17:30",
+  "space_id": "muse_zpd_mobile",
+  "timezone": "Asia/Shanghai",
+  "max_retained_issues": 10
+}

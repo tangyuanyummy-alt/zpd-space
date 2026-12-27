@@ -1,0 +1,23 @@
+# Local reader profile (personal anchors) — use profile.example.json as the template
+profile.json
+
+# Runtime data
+app.db
+app.db-shm
+app.db-wal
+blobs/
+
+# Dependencies & build output
+node_modules/
+client/dist/
+server/dist/
+.bun-cache/
+.space-build/
+.space-build-cloudflare/
+.space-build-cvm/
+
+# Local planning / audit artifacts (may contain personal context)
+DATA-PLAN.md
+audits/
+*.tsbuildinfo
+.tsbuildinfo*

@@ -1,0 +1,1 @@
+ALTER TABLE generation_runs ADD COLUMN force INTEGER NOT NULL DEFAULT 0;
